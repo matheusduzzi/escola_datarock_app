@@ -1,0 +1,12 @@
+id_pedido,empresa,conta,modelo,quantidade,status
+OR-101,Têxtil Norte,compras@textilnorte.invalid,Camisa polo,120,novo
+OR-102,Padaria Sol,compras@padariasol.invalid,Avental,15,novo
+OR-103,Restaurante Mar,rh@restaurantemar.invalid,Dólmã,40,em orçamento
+OR-104,Têxtil Norte,compras@textilnorte.invalid,Calça de brim,200,em orçamento
+OR-105,Padaria Sol,compras@padariasol.invalid,Touca,30,enviado
+OR-106,Restaurante Mar,rh@restaurantemar.invalid,Avental,40,novo
+OR-107,Têxtil Norte,compras@textilnorte.invalid,Jaleco,8,enviado
+OR-108,Padaria Sol,compras@padariasol.invalid,Camiseta,100,novo
+OR-109,Restaurante Mar,,Dólmã,25,novo
+OR-110,Têxtil Norte,compras@textilnorte.invalid,Camisa polo,60,novo
+OR-111,Restaurante Mar,rh@restaurantemar.invalid,Calça de brim,12,enviado

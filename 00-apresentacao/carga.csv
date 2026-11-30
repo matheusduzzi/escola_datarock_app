@@ -1,0 +1,8 @@
+etapa,pessoas_ao_mesmo_tempo,pedidos_por_segundo,tempo_medio_ms,pedidos_com_erro
+1,10,18,210,0
+2,25,44,260,0
+3,50,86,340,0
+4,100,150,620,0
+5,150,171,1180,0
+6,200,168,2450,21
+7,300,160,4800,96
